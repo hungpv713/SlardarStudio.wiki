@@ -1,6 +1,6 @@
 ## Privacy Policy
 
-built the Blocks Tower 3D app as a Free app. This SERVICE is provided by at no cost and is intended for use as is.
+built the Slardar Studio's apps as a Free app. This SERVICE is provided by at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
